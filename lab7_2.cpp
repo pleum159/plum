@@ -9,7 +9,8 @@ int main(){
         cin >> x;
         if(x%2==0){
             even++;
-        }else{
+        }
+        if(x%2!=0){
             odd++;
         }    
         
